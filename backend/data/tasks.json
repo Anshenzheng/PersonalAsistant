@@ -1,0 +1,24 @@
+[
+  {
+    "id": "0f49ae01",
+    "name": "每日AI新闻",
+    "query": "AI技术最新进展",
+    "schedule_type": "daily",
+    "schedule_expr": "20:05",
+    "status": "active",
+    "model_id": "5c9f461f",
+    "created_at": "2026-05-26T20:00:42.587310",
+    "last_run": "2026-05-26T20:05:14.220459"
+  },
+  {
+    "id": "e789866a",
+    "name": "每日硬件新闻",
+    "query": "GPU最新新闻",
+    "schedule_type": "interval",
+    "schedule_expr": "2",
+    "status": "active",
+    "model_id": null,
+    "created_at": "2026-05-26T20:05:48.836707",
+    "last_run": "2026-05-26T20:29:43.607338"
+  }
+]

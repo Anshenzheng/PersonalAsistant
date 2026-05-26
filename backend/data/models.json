@@ -1,0 +1,13 @@
+[
+  {
+    "id": "5c9f461f",
+    "name": "DeepSeek",
+    "provider": "deepseek",
+    "api_key": "sk-4ec58579408a4a249ba002f1d4f91b25",
+    "api_base": "https://api.deepseek.com/v1",
+    "model_name": "deepseek-chat",
+    "is_default": true,
+    "max_tokens": 4096,
+    "temperature": 0.7
+  }
+]

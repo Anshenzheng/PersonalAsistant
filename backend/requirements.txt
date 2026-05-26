@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+schedule
+python-dotenv
+pydantic
+websockets
+duckduckgo-search
