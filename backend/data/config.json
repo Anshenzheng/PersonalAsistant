@@ -1,0 +1,47 @@
+{
+  "models": [
+    {
+      "name": "DeepSeek",
+      "provider": "deepseek",
+      "api_base": "https://api.deepseek.com/v1",
+      "api_key": "sk-4ec58579408a4a249ba002f1d4f91b25",
+      "model_name": "deepseek-chat",
+      "is_default": true,
+      "id": "3002c5ed-f0c2-4207-97e0-a744f0a70ea7"
+    },
+    {
+      "name": "deepseek",
+      "provider": "deepseek",
+      "api_base": "https://api.deepseek.com",
+      "api_key": "sk-4ec58579408a4a249ba002f1d4f91b25",
+      "model_name": "deepseek-chat",
+      "is_default": false,
+      "id": "88e58dc2-c4a8-4ac0-a8cd-ebdbb40c1311"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "每日AI新闻搜集",
+      "keyword": "AI新闻",
+      "cron": "35 20 * * *",
+      "model_id": "3002c5ed-f0c2-4207-97e0-a744f0a70ea7",
+      "enabled": true,
+      "prompt": "请搜索最近两天最热门的AI新闻",
+      "id": "e615d698-fe5b-42b0-9423-5ebea87e2cbf",
+      "last_run": "2026-05-26T20:33:22.557621",
+      "last_result": null
+    },
+    {
+      "name": "GPU",
+      "keyword": "GPU相关最新的新闻讯息",
+      "cron": "36 20 * * *",
+      "model_id": "88e58dc2-c4a8-4ac0-a8cd-ebdbb40c1311",
+      "enabled": true,
+      "prompt": null,
+      "id": "176c370d-a07e-4f22-84c0-e73bbe95ecbc",
+      "last_run": "2026-05-26T20:42:35.316566",
+      "last_result": null
+    }
+  ],
+  "default_model_id": "3002c5ed-f0c2-4207-97e0-a744f0a70ea7"
+}
