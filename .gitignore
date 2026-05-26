@@ -8,6 +8,7 @@
 *.tmp
 .DS_Store
 Thumbs.db
+.claude/
 
 # ==========================================
 # 2. 后端配置 (Java/Maven/Spring Boot)
@@ -78,6 +79,9 @@ build/
 develop-eggs/
 dist/
 downloads/
+# 本项目的本地配置（含 API Key）
+backend/config/models.json
+backend/config/tasks.json
 eggs/
 .eggs/
 lib/
