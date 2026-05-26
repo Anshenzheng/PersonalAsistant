@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    {
+      "id": "c3b54066",
+      "name": "每日GPU新闻搜集",
+      "keyword": "GPU相关最新的新闻讯息",
+      "cron_hour": 21,
+      "cron_minute": 4,
+      "cron_days": "mon-sun",
+      "model_id": "02de3769",
+      "status": "active",
+      "prompt_template": "请根据以下搜索结果，整理出一份简洁的资讯摘要。要求：使用 Markdown 格式，按重要性排序，每条包含标题、摘要和来源链接。\n\n搜索结果：\n{search_results}",
+      "created_at": 1779800632.7242985,
+      "last_run": 1779800648.6982102
+    },
+    {
+      "id": "0a70efc2",
+      "name": "每日AI新闻搜集",
+      "keyword": "AI新闻",
+      "cron_hour": 21,
+      "cron_minute": 6,
+      "cron_days": "mon-sun",
+      "model_id": "02de3769",
+      "status": "active",
+      "prompt_template": "请根据以下搜索结果，整理出一份简洁的资讯摘要。要求：使用 Markdown 格式，按重要性排序，每条包含标题、摘要和来源链接。\n\n搜索结果：\n{search_results}",
+      "created_at": 1779800675.520458,
+      "last_run": 1779800766.4728837
+    }
+  ]
+}
